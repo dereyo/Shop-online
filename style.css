@@ -336,7 +336,7 @@ body {
 #sm-banner .banner-box {
   display: flex;
   background-image: url(img/banner/b17.jpg);
-  min-width: 100%;
+  min-width: 660px;
   background-size: cover;
   background-position: center;
   height: 50vh;
@@ -1097,6 +1097,18 @@ footer .copyright {
     padding: 0 20px;
     background-position: 55%;
   }
+  #hero button {
+    background-image: url(img/button.png);
+    background-color: transparent;
+    color: #088178;
+    border: 0;
+    padding: 14px 80px 14px 65px;
+    background-repeat: no-repeat;
+    font-weight: 600;
+    font-size: 12px;
+    cursor: pointer;
+    background-size: 91%;
+}
   #feature {
     justify-content: space-between;
   }
